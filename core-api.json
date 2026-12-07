@@ -1,12 +1,13 @@
 {
     "name": "larpcord-core-api",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Core API and official metadata for Larpcord.",
     "schemaVersion": 1,
     "official": {
         "ownerUserId": "821755569248403487",
         "tag": {
-            "type": "OFFICIAL"
+            "label": "LARPCORD",
+            "tooltip": "Official owner of Larpcord"
         }
     },
     "endpoints": {
